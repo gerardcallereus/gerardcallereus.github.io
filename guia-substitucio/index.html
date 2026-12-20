@@ -1,0 +1,1102 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        document.querySelector('meta[name="color-scheme"]').content =
+          localStorage.getItem("color-scheme") ?? "light dark";
+      } catch {}
+    </script>
+    <title>Guia pel professor/a de Tecnologia · Institut Tramuntana</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../" title="Tornar a Tecnològicament">
+          <span class="brand-badge" aria-hidden="true">T</span>
+          <span>Tecnològicament</span>
+        </a>
+        <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Canviar el tema visual"
+            title="Canviar entre mode clar i fosc"
+          >
+            <span class="theme-label-light" aria-hidden="true">☀️ Mode clar</span>
+            <span class="theme-label-dark" aria-hidden="true">🌙 Mode fosc</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-tag">Substitució · Gener – Juny · Institut Tramuntana</div>
+        <h1 id="page-title">Guia pel professor/a de Tecnologia</h1>
+        <p class="lead">
+          Benvingut/da al <strong>Tramuntana</strong>! Em dic <strong>Gerard</strong> i et tocarà
+          fer la meva substitució del gener fins al juny. En aquesta guia t'explico com treballem al
+          centre, tota la feina que hem fet aquest <strong>primer trimestre</strong> i què s'hauria
+          de fer el <strong>2n i 3r trimestre</strong> a totes les matèries. En cas de qualsevol
+          problema o dubte, pots escriure'm a
+          <a href="mailto:gerardcallereus@gmail.com">gerardcallereus@gmail.com</a>.
+        </p>
+
+        <div class="stats-grid" aria-label="Resum de la càrrega lectiva">
+          <div class="stat-card">
+            <span class="stat-value">5</span>
+            <span class="stat-label">Matèries</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">18 h</span>
+            <span class="stat-label">Hores setmanals docents</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">2 h</span>
+            <span class="stat-label">Coordinacions PCT</span>
+          </div>
+          <div class="stat-card highlight">
+            <span class="stat-value">4t ESO</span>
+            <span class="stat-label">Prioritat inicial (sense codocència)</span>
+          </div>
+        </div>
+
+        <aside class="callout callout-tip" aria-label="Consell d'inici">
+          <strong>Consell pels primers dies:</strong> les dues matèries de projectes (PCT 2n i PCT
+          3r) tenen codocència i una hora de coordinació setmanal cadascuna; els companys t'ajudaran
+          a ubicar-te de seguida. Al principi, centra més la teva energia en les
+          <strong>optatives de 4t</strong>, ja que no tenen codocència.
+        </aside>
+
+        <aside class="callout callout-info" aria-label="Sala de Mestres">
+          <strong>🏛️ Sala de Mestres (eina de centre):</strong> aquest web és l'eina on consultar
+          les informacions, normatives o procediments que els docents hem de fer en diferents
+          moments del curs.
+          <div class="resource-links" style="margin-top: 0.65rem">
+            <a
+              class="resource-chip"
+              href="https://sites.google.com/vapordelfil.cat/salademestresietramuntana"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              🔗 Obrir Sala de Mestres IE Tramuntana ↗
+            </a>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Horari setmanal interactiu -->
+      <section class="schedule-section" id="schedule-section" aria-labelledby="schedule-title">
+        <div class="schedule-header">
+          <div>
+            <h2 id="schedule-title">Horari setmanal</h2>
+            <p class="muted">
+              Fes clic a qualsevol matèria de l'horari per anar directament a la seva guia, o usa els
+              filtres inferiors per ressaltar-la.
+            </p>
+          </div>
+        </div>
+
+        <div class="table-scroll" role="region" aria-label="Taula d'horari setmanal" tabindex="0">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Hora</th>
+                <th scope="col">Dilluns</th>
+                <th scope="col">Dimarts</th>
+                <th scope="col">Dimecres</th>
+                <th scope="col">Dijous</th>
+                <th scope="col">Divendres</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">8:30 – 9:30</th>
+                <td class="cell-empty"></td>
+                <td class="cell-tec4" data-subject-link="tec-4">
+                  <button type="button" class="cell-btn">
+                    <strong>Tecnologia 4t ESO</strong>
+                    <span>Aula 4t B/Tecno</span>
+                  </button>
+                </td>
+                <td class="cell-pct2" data-subject-link="pct-2">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 2n d'ESO</strong>
+                    <span>Gerard, Jordi, Sílvia</span>
+                  </button>
+                </td>
+                <td class="cell-other">
+                  <strong>Guàrdia Pis 3</strong>
+                </td>
+                <td class="cell-tec4" data-subject-link="tec-4">
+                  <button type="button" class="cell-btn">
+                    <strong>Tecnologia 4t ESO</strong>
+                    <span>Aula 4t B/Tecno</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">9:30 – 10:30</th>
+                <td class="cell-pct3" data-subject-link="pct-3">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 3r ESO</strong>
+                    <span>Gerard, Sílvia, Maria</span>
+                  </button>
+                </td>
+                <td class="cell-pct3" data-subject-link="pct-3">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 3r ESO</strong>
+                    <span>Gerard, Sílvia, Maria</span>
+                  </button>
+                </td>
+                <td class="cell-pla" data-subject-link="pla-personal">
+                  <button type="button" class="cell-btn">
+                    <strong>Pla personal</strong>
+                    <span>Espai tecnològic</span>
+                  </button>
+                </td>
+                <td class="cell-pct2" data-subject-link="pct-2">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 2n d'ESO</strong>
+                    <span>Gerard, Jordi, Sílvia</span>
+                  </button>
+                </td>
+                <td class="cell-other">
+                  <strong>Guàrdia Pis 3</strong>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">10:30 – 11:30</th>
+                <td class="cell-pct3" data-subject-link="pct-3">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 3r ESO</strong>
+                    <span>Gerard, Sílvia, Maria</span>
+                  </button>
+                </td>
+                <td class="cell-pct3" data-subject-link="pct-3">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 3r ESO</strong>
+                    <span>Gerard, Sílvia, Maria</span>
+                  </button>
+                </td>
+                <td class="cell-pct3" data-subject-link="pct-3">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 3r ESO</strong>
+                    <span>Gerard, Sílvia, Maria</span>
+                  </button>
+                </td>
+                <td class="cell-pct2" data-subject-link="pct-2">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 2n d'ESO</strong>
+                    <span>Gerard, Jordi, Sílvia</span>
+                  </button>
+                </td>
+                <td class="cell-other">
+                  <strong>Preparar aplicació</strong>
+                </td>
+              </tr>
+
+              <tr class="row-break">
+                <th scope="row">11:30 – 12:00</th>
+                <td></td>
+                <td><strong>Pati SJM</strong><span>2n d'ESO</span></td>
+                <td></td>
+                <td></td>
+                <td><strong>Pati Pista</strong></td>
+              </tr>
+
+              <tr>
+                <th scope="row">12:00 – 13:00</th>
+                <td class="cell-pct2" data-subject-link="pct-2">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 2n d'ESO</strong>
+                    <span>Gerard, Jordi, Sílvia</span>
+                  </button>
+                </td>
+                <td class="cell-empty"></td>
+                <td class="cell-pct3" data-subject-link="pct-3">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 3r ESO</strong>
+                    <span>Gerard, Sílvia, Maria</span>
+                  </button>
+                </td>
+                <td class="cell-prog" data-subject-link="prog-rob">
+                  <button type="button" class="cell-btn">
+                    <strong>Opt. Robòtica i Digitalització</strong>
+                    <span>4t d'ESO</span>
+                  </button>
+                </td>
+                <td class="cell-other" data-subject-link="pct-2">
+                  <button type="button" class="cell-btn">
+                    <strong>R.PCT 2n ESO</strong>
+                    <span>Coordinació</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">13:00 – 14:00</th>
+                <td class="cell-pct2" data-subject-link="pct-2">
+                  <button type="button" class="cell-btn">
+                    <strong>PCT 2n d'ESO</strong>
+                    <span>Gerard, Jordi, Sílvia</span>
+                  </button>
+                </td>
+                <td class="cell-empty"></td>
+                <td class="cell-prog" data-subject-link="prog-rob">
+                  <button type="button" class="cell-btn">
+                    <strong>Opt. Robòtica i Digitalització</strong>
+                    <span>4t d'ESO</span>
+                  </button>
+                </td>
+                <td class="cell-empty"></td>
+                <td class="cell-pla" data-subject-link="pla-personal">
+                  <button type="button" class="cell-btn">
+                    <strong>Pla personal</strong>
+                    <span>Espai tecnològic</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr class="row-break">
+                <th scope="row">14:00 – 15:00</th>
+                <td colspan="5"><strong>Temps de migdia</strong></td>
+              </tr>
+
+              <tr>
+                <th scope="row">15:00 – 16:00</th>
+                <td class="cell-pla" data-subject-link="pla-personal">
+                  <button type="button" class="cell-btn">
+                    <strong>Pla personal</strong>
+                    <span>Espai tecnològic</span>
+                  </button>
+                </td>
+                <td class="cell-empty"></td>
+                <td class="cell-other">
+                  <span>Claustres, avaluacions, formacions d'equip.</span>
+                </td>
+                <td class="cell-other" data-subject-link="pct-3">
+                  <button type="button" class="cell-btn">
+                    <strong>R.PCT 3r ESO</strong>
+                    <span>Coordinació</span>
+                  </button>
+                </td>
+                <td class="cell-empty"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="controls-bar" aria-label="Filtres i cerca">
+        <div class="filter-pills" role="group" aria-label="Filtrar per matèria">
+          <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">
+            Totes (5)
+          </button>
+          <button type="button" class="pill" data-filter="pct-2" aria-pressed="false">
+            PCT 2n ESO
+          </button>
+          <button type="button" class="pill" data-filter="pct-3" aria-pressed="false">
+            PCT 3r ESO
+          </button>
+          <button type="button" class="pill" data-filter="tec-4" aria-pressed="false">
+            Tecnologia 4t
+          </button>
+          <button type="button" class="pill" data-filter="prog-rob" aria-pressed="false">
+            Programació i Robòtica
+          </button>
+          <button type="button" class="pill" data-filter="pla-personal" aria-pressed="false">
+            Pla Personal
+          </button>
+        </div>
+
+        <div class="search-and-actions">
+          <label class="search-box">
+            <span class="sr-only">Cercar a la guia</span>
+            <input
+              type="search"
+              id="guide-search"
+              placeholder="Cerca projectes, profes, eines..."
+              autocomplete="off"
+            />
+          </label>
+          <button
+            type="button"
+            id="toggle-all-btn"
+            class="secondary-btn"
+            aria-expanded="true"
+          >
+            <span class="expand">Expandir tot</span>
+            <span class="collapse">Replegar tot</span>
+          </button>
+        </div>
+      </section>
+
+      <div id="empty-state" class="empty-state" hidden>
+        No s'ha trobat cap secció que coincideixi amb la cerca.
+        <button type="button" id="reset-filters-btn" class="link-btn">Mostra-ho tot</button>
+      </div>
+
+      <section class="subjects-list" id="subjects-accordion" aria-label="Matèries i orientacions">
+        <!-- PCT 2n ESO -->
+        <article class="subject-card" data-subject="pct-2">
+          <div class="subject-header">
+            <div class="subject-title-row">
+              <h2>PCT 2n d'ESO</h2>
+              <div class="badges">
+                <span class="badge badge-hours">5 hores</span>
+                <span class="badge badge-codoc">Codocència · +1h coordinació</span>
+              </div>
+            </div>
+            <p class="subject-team">
+              Equip docent: <strong>Sílvia</strong> (Física i Química ·
+              <a href="mailto:silvia.martinez@ietramuntana.cat">silvia.martinez@ietramuntana.cat</a>)
+              i <strong>Jordi</strong> (Biologia i Geologia ·
+              <a href="mailto:jordi.soler@ietramuntana.cat">jordi.soler@ietramuntana.cat</a>)
+            </p>
+          </div>
+
+          <details open>
+            <summary>Detall de la matèria, 1r trimestre i continuïtat</summary>
+            <div class="details-body">
+              <p>
+                Aquesta matèria és la de <strong>projectes cientificotecnològics</strong>. A segon
+                engloba les matèries de Tecnologia, Emprenedoria i Física i Química.
+              </p>
+
+              <div class="trimester-grid">
+                <div class="trimester-box done">
+                  <h3>1r Trimestre (Fet)</h3>
+                  <p>
+                    Hem fet un projecte tecnològic, juntament amb l'optativa d'emprenedoria, que es
+                    diu <strong>Artífex</strong>. Aquest projecte s'ha liderat des de la matèria de
+                    Tecnologia.
+                  </p>
+                  <p>
+                    És un projecte de <strong>marca personal, disseny gràfic i producció de joieria</strong>
+                    (des de la ideació fins a la comercialització): creació d'una marca o
+                    cooperativa pròpia i disseny tècnic i paramètric de peces (com arracades) amb
+                    modelat 3D i blocs de codi (<em>Tinkercad Codeblocks</em>).
+                  </p>
+                </div>
+                <div class="trimester-box next">
+                  <h3>2n i 3r Trimestre (Per fer)</h3>
+                  <p>
+                    Els projectes que resten per fer els haurien de liderar els altres professors.
+                    Això no significa que no puguis aportar o que no es puguin afegir sabers de
+                    Tecnologia, però el pes principal del projecte l'haurien de portar ells.
+                  </p>
+                </div>
+              </div>
+
+              <div class="resources-block">
+                <h3>Enllaços i recursos</h3>
+                <div class="resource-links">
+                  <a
+                    class="resource-chip"
+                    href="https://www.tecnologicament.cat/artifex"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🌐 Web d'Artífex ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://classroom.google.com/c/ODcyMjIwNzY0OTU1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🏫 Classroom Artífex ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://drive.google.com/drive/u/0/folders/18DAefHAuCjUcXCSSQObpFTvDf3zw9tc_"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    📁 Carpeta Drive Artífex ↗
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </details>
+        </article>
+
+        <!-- PCT 3r ESO -->
+        <article class="subject-card" data-subject="pct-3">
+          <div class="subject-header">
+            <div class="subject-title-row">
+              <h2>PCT 3r d'ESO</h2>
+              <div class="badges">
+                <span class="badge badge-hours">6 hores</span>
+                <span class="badge badge-codoc">Codocència · +1h coordinació</span>
+              </div>
+            </div>
+            <p class="subject-team">
+              Equip docent: <strong>Sílvia</strong> (Física i Química ·
+              <a href="mailto:silvia.martinez@ietramuntana.cat">silvia.martinez@ietramuntana.cat</a>)
+              i <strong>Maria</strong> (Biologia i Geologia ·
+              <a href="mailto:maria.espelt@ietramuntana.cat">maria.espelt@ietramuntana.cat</a>)
+            </p>
+          </div>
+
+          <details open>
+            <summary>Detall de la matèria, 1r trimestre i continuïtat</summary>
+            <div class="details-body">
+              <p>
+                És la mateixa matèria que a segon, però en aquest curs es treballa també la
+                <strong>Biologia i Geologia</strong>.
+              </p>
+
+              <div class="trimester-grid">
+                <div class="trimester-box done">
+                  <h3>1r Trimestre (Fet)</h3>
+                  <p>
+                    Ja he liderat un projecte de Tecnologia, juntament amb l'optativa de programació
+                    i robòtica, que es diu
+                    <a
+                      href="https://www.tecnologicament.cat/pocona/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      ><strong>Pocona</strong></a
+                    >.
+                  </p>
+                  <p>
+                    És un projecte tecnològic i social basat en iniciatives reals de cooperació al
+                    desenvolupament al municipi de <strong>Pocona (Bolívia)</strong>, on l'alumnat
+                    analitza problemes reals d'accés a serveis bàsics o telecomunicacions i planteja
+                    solucions tecnològiques sostenibles.
+                  </p>
+                </div>
+                <div class="trimester-box next">
+                  <h3>2n i 3r Trimestre (Per fer)</h3>
+                  <p>
+                    De cara al segon trimestre, els projectes els haurien de liderar els altres
+                    professors. Tot el que puguis aportar de sabers de Tecnologia sempre serà positiu
+                    per la matèria.
+                  </p>
+                </div>
+              </div>
+
+              <div class="resources-block">
+                <h3>Enllaços i recursos</h3>
+                <div class="resource-links">
+                  <a
+                    class="resource-chip"
+                    href="https://www.tecnologicament.cat/pocona/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🌐 Web de Pocona ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://classroom.google.com/c/ODI2MzA3NjM5NTU0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🏫 Classroom Pocona ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://drive.google.com/drive/u/0/folders/1zcYFN_MkJTAJhnrFRJMO_d15jaMGHJr2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    📁 Carpeta Drive Pocona ↗
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </details>
+        </article>
+
+        <!-- Tecnologia 4t ESO -->
+        <article class="subject-card is-priority" data-subject="tec-4">
+          <div class="subject-header">
+            <div class="subject-title-row">
+              <h2>Tecnologia 4t d'ESO</h2>
+              <div class="badges">
+                <span class="badge badge-hours">2 hores</span>
+                <span class="badge badge-priority">Optativa · Sense codocència</span>
+              </div>
+            </div>
+            <p class="subject-team">Docència individual · Llibertat d'organització</p>
+          </div>
+
+          <details open>
+            <summary>1r trimestre i 4 opcions per al 2n i 3r trimestre</summary>
+            <div class="details-body">
+              <div class="trimester-box done">
+                <h3>1r Trimestre (Fet)</h3>
+                <p>
+                  Hem treballat <strong>“Producció d’energia elèctrica”</strong> amb el projecte
+                  <a
+                    href="https://www.tecnologicament.cat/Catalunya-Repte-Energetic/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><strong>Catalunya: Repte Energètic</strong></a
+                  >, ja que no havien fet res durant l'ESO. No acostuma a ser un saber típic de 4t,
+                  però creia que era important que ho treballéssim.
+                </p>
+                <p>
+                  <strong>Pendent d'acabar:</strong> ja hem fet tota la part de
+                  <strong>recerca i esbós</strong>, però ens ha faltat acabar la part del projecte
+                  de l'aula maker (mira al Classroom l'apartat de
+                  <strong>Projecte Maker: Làmpada Intel·ligent</strong>, i consulta aquí els
+                  <a
+                    href="https://drive.google.com/file/d/1M1MBCXJtQaZJLRINWHaHlIckKUr19MQT/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><strong>requisits del projecte</strong></a
+                  >). A l'estanteria de l'aula maker hi ha tots els documents de treball en grup, i
+                  en aquest full de càlcul tens els
+                  <a
+                    href="https://docs.google.com/spreadsheets/d/1FVEDm1bKyxuT-fuQhdRnAFRbemyRggIHRPjifBYUnUY/edit?gid=1013159921#gid=1013159921"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><strong>grups de la làmpada i l'avaluació del 1r trimestre</strong></a
+                  >.
+                </p>
+              </div>
+
+              <div class="options-block">
+                <h3>Què treballar al 2n i 3r trimestre? (Opcions recomanades)</h3>
+                <p class="muted">
+                  Et deixo llibertat perquè t'organitzis de la millor manera. Pots triar o combinar
+                  aquestes opcions:
+                </p>
+                <div class="options-grid">
+                  <div class="option-card">
+                    <span class="option-badge">Opció 1 · Si vas mal de temps</span>
+                    <h4>
+                      Replicar el projecte
+                      <a
+                        href="https://www.tecnologicament.cat/pocona/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Pocona</a
+                      >
+                      (de 3r)
+                    </h4>
+                    <p>
+                      Bona opció perquè ells no el van fer el curs passat. Els professors de PCT de
+                      3r segur que et poden ajudar a muntar-ho. Per la matèria de
+                      <strong>Tecnologia</strong>, et recomano que l'alumnat se centri en
+                      l'apartat <strong>3. Terreny i Comunicacions</strong>.
+                    </p>
+                  </div>
+                  <div class="option-card">
+                    <span class="option-badge">Opció 2 · Si segueixes just de temps</span>
+                    <h4>
+                      Replicar el projecte
+                      <a
+                        href="https://www.tecnologicament.cat/artifex"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Artífex</a
+                      >
+                      (de 2n)
+                    </h4>
+                    <p>
+                      Tampoc l'han fet i segur que els agrada, tot i que és un projecte més pensat
+                      per a 1r o 2n d'ESO. La <strong>Sílvia</strong> o el <strong>Jordi</strong>
+                      et poden ajudar a muntar-ho.
+                    </p>
+                  </div>
+                  <div class="option-card">
+                    <span class="option-badge">Opció 3 · Sense materials preparats</span>
+                    <h4>Electrònica analògica i digital</h4>
+                    <p>Contingut clàssic de 4t d'ESO per preparar des de zero.</p>
+                  </div>
+                  <div class="option-card">
+                    <span class="option-badge">Opció 4 · Sense materials preparats</span>
+                    <h4>Habitatge i domòtica</h4>
+                    <p>Instal·lacions, eficiència i automatització de l'habitatge.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resources-block">
+                <h3>Enllaços i recursos</h3>
+                <div class="resource-links">
+                  <a
+                    class="resource-chip"
+                    href="https://www.tecnologicament.cat/Catalunya-Repte-Energetic/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    ⚡ Catalunya: Repte Energètic ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://drive.google.com/file/d/1M1MBCXJtQaZJLRINWHaHlIckKUr19MQT/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    📄 Requisits Làmpada Intel·ligent ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://docs.google.com/spreadsheets/d/1FVEDm1bKyxuT-fuQhdRnAFRbemyRggIHRPjifBYUnUY/edit?gid=1013159921#gid=1013159921"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    📊 Grups làmpada i avaluació 1r T ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <!-- Programació i Robòtica -->
+        <article class="subject-card is-priority" data-subject="prog-rob">
+          <div class="subject-header">
+            <div class="subject-title-row">
+              <h2>Programació i Robòtica (4t d'ESO)</h2>
+              <div class="badges">
+                <span class="badge badge-hours">2 hores</span>
+                <span class="badge badge-priority">Optativa · Sense codocència</span>
+              </div>
+            </div>
+          </div>
+
+          <details open>
+            <summary>1r trimestre i opcions per al 2n i 3r trimestre</summary>
+            <div class="details-body">
+              <div class="trimester-box done">
+                <h3>1r Trimestre (Fet)</h3>
+                <p>
+                  Ens hem centrat en la programació d'aplicacions mòbils fent servir
+                  <strong>MIT App Inventor</strong> i <em>vibe coding</em> amb Gemini. Aquí tens
+                  el
+                  <a
+                    href="https://docs.google.com/spreadsheets/d/1yZG0RBLFXEbgf_iDd2wayOLyIrz7-8Xy1jVd8d0R8Ig/edit?gid=0#gid=0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><strong>document d'avaluació del 1r trimestre</strong></a
+                  >.
+                </p>
+              </div>
+
+              <div class="options-block">
+                <h3>Què treballar al 2n i 3r trimestre? (Opcions recomanades)</h3>
+                <p class="muted">
+                  Et deixo llibertat perquè t'organitzis de la millor manera. Pots triar o combinar
+                  aquestes opcions:
+                </p>
+                <div class="options-grid">
+                  <div class="option-card">
+                    <span class="option-badge">Opció 1 · Projecte compartit (~3 setmanes)</span>
+                    <h4>
+                      Replicar el projecte
+                      <a
+                        href="https://www.tecnologicament.cat/pocona/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Pocona</a
+                      >
+                      (de 3r)
+                    </h4>
+                    <p>
+                      Com que no el van fer el curs passat, també el poden fer a aquesta optativa,
+                      centrant-se en el punt <strong>4. Xarxa de comunicació</strong>.
+                    </p>
+                  </div>
+                  <div class="option-card">
+                    <span class="option-badge">Opció 2 · Preparada (~1 mes)</span>
+                    <h4>
+                      <a
+                        href="https://classroom.google.com/r/ODA3OTY1NTgzMDMx"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Unitat F.C. Tramuntana</a
+                      >
+                    </h4>
+                    <p>
+                      Unitat força pautada on es treballa la programació textual amb fulls de càlcul
+                      de Google. Dura aproximadament un mes.
+                    </p>
+                  </div>
+                  <div class="option-card">
+                    <span class="option-badge">Opció 3 · Mini càpsula Pla Personal (2–3 hores)</span>
+                    <h4>
+                      <a
+                        href="https://docs.google.com/document/d/1B0WjAawnWrw18fwk3khbd2oQhnDpjXEe9SM7yiGuZ8E/edit?tab=t.0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >8.1 Com aprèn una IA?</a
+                      >
+                    </h4>
+                    <p>
+                      Com funciona la Intel·ligència Artificial (tampoc l'han fet): com aprèn patrons
+                      amb simuladors i entrenant un model a <em>Teachable Machine</em>, per què no
+                      «pensa», biaixos i al·lucinacions, dilemes ètics (<em>Moral Machine</em> del
+                      MIT i retenció a xarxes) i creació de <em>prompts</em> de forma crítica i
+                      responsable.
+                    </p>
+                  </div>
+                  <div class="option-card">
+                    <span class="option-badge">Opció 4 · Proposta Pla Personal (2 h · Nivell: Mig-Avançat)</span>
+                    <h4>
+                      <a
+                        href="https://docs.google.com/document/d/15bZbMM949EjZVoJy4dR7yIjMllWoQWLQuc4ZnvyYUrM/edit?usp=sharing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >2.4 Enigma</a
+                      >
+                    </h4>
+                    <p>
+                      Viatge a la Segona Guerra Mundial per descobrir com Alan Turing i el seu equip
+                      van desxifrar la màquina de missatges secrets Enigma, i com l'enginy humà i
+                      les primeres màquines de càlcul van donar origen als ordinadors, videojocs i
+                      mòbils actuals.
+                    </p>
+                  </div>
+                  <div class="option-card">
+                    <span class="option-badge">Opció 5 · Projecte final (Disseny + Vibe Coding)</span>
+                    <h4>
+                      App d'impacte al barri o institut (<a
+                        href="https://mschools.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >mSchools</a
+                      >)
+                    </h4>
+                    <p>
+                      Al 1r trimestre també hem treballat <em>vibe coding</em> amb Gemini creant
+                      aplicacions. Com a projecte final, poden idear una app útil per al barri o
+                      l'institut (seguint el context de <a
+                        href="https://mschools.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >mSchools</a
+                      >): <strong>1)</strong> dissenyar les finestres en paper,
+                      <strong>2)</strong> passar-les a <strong>Figma</strong> i
+                      <strong>3)</strong> programar-la amb <strong>Gemini</strong> a partir de les
+                      imatges de Figma.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resources-block">
+                <h3>Enllaços i recursos</h3>
+                <div class="resource-links">
+                  <a
+                    class="resource-chip"
+                    href="https://docs.google.com/spreadsheets/d/1yZG0RBLFXEbgf_iDd2wayOLyIrz7-8Xy1jVd8d0R8Ig/edit?gid=0#gid=0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    📊 Avaluació 1r Trimestre ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://classroom.google.com/r/ODA3OTY1NTgzMDMx"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🏫 Classroom F.C. Tramuntana ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://docs.google.com/document/d/1B0WjAawnWrw18fwk3khbd2oQhnDpjXEe9SM7yiGuZ8E/edit?tab=t.0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🧠 8.1 Com aprèn una IA? (Document) ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://docs.google.com/document/d/15bZbMM949EjZVoJy4dR7yIjMllWoQWLQuc4ZnvyYUrM/edit?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🔐 2.4 Enigma (Document) ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://appinventor.mit.edu/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    📱 MIT App Inventor ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://mschools.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🚀 mSchools ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://www.figma.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🎨 Figma ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://www.tinkercad.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    ⚡ Tinkercad (Simulador) ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://www.arduino.cc/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🤖 Arduino ↗
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </details>
+        </article>
+
+        <!-- Pla Personal -->
+        <article class="subject-card" data-subject="pla-personal">
+          <div class="subject-header">
+            <div class="subject-title-row">
+              <h2>Pla Personal</h2>
+              <div class="badges">
+                <span class="badge badge-hours">3 hores</span>
+              </div>
+            </div>
+            <p class="subject-team">
+              Persona de referència: <strong>Carme Jarque</strong> ·
+              <a href="mailto:carme.jarque@ietramuntana.cat">carme.jarque@ietramuntana.cat</a>
+            </p>
+          </div>
+
+          <details open>
+            <summary>Informació de la matèria, contacte i enllaços</summary>
+            <div class="details-body">
+              <p>
+                Ara mateix hi ha <strong>15 propostes actives</strong>, i a l'app de Pla Personal
+                es poden activar o desactivar (pregunta a la Carme com fer-ho). Et recomano que les
+                primeres setmanes et familiaritzis amb <strong>3–5 propostes</strong> i que de mica
+                en mica vagis ampliant l'oferta. Tot i que estan pensades perquè l'alumnat sigui
+                autònom, a vegades tenen dubtes i necessiten suport.
+              </p>
+
+              <div class="callout callout-info">
+                <strong>Propostes fàcils recomanades per començar:</strong>
+                <ul class="starter-list">
+                  <li><strong>1.</strong> Què és la Tecnologia?</li>
+                  <li><strong>2.1</strong> Tents and Trees</li>
+                  <li><strong>2.2</strong> El joc de la vida</li>
+                  <li><strong>3.1</strong> Com pensen els robots?</li>
+                  <li><strong>4.1</strong> Reptes TinkerCAD</li>
+                </ul>
+              </div>
+
+              <p style="margin-top: 0.9rem">
+                Per qualsevol dubte sobre el funcionament de Pla Personal, la persona de referència
+                al centre és la <strong>Carme Jarque</strong>
+                (<a href="mailto:carme.jarque@ietramuntana.cat">carme.jarque@ietramuntana.cat</a>).
+              </p>
+
+              <div class="resources-block">
+                <h3>Enllaços i recursos</h3>
+                <div class="resource-links">
+                  <a
+                    class="resource-chip"
+                    href="https://sites.google.com/xtec.cat/pla-personal-26-27/presentaci%C3%B3?authuser=0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🌐 Web Pla Personal ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://sites.google.com/xtec.cat/pla-personal-26-27/cat%C3%A0leg-per-%C3%A0mbits/tecnol%C3%B2gic"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🛠️ Àmbit de Tecnologia ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://pla-personal-ie-tramuntana-v7-0.ai.studio/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    📲 App Pla Personal ↗
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </details>
+        </article>
+      </section>
+
+      <!-- Aula Maker -->
+      <section class="maker-section" id="maker-section" aria-labelledby="maker-title">
+        <div class="maker-header">
+          <div>
+            <h2 id="maker-title">L'Aula Maker</h2>
+            <p class="muted">
+              L'aula maker es divideix en dos espais diferenciats: <strong>espai net</strong>
+              (impressores 3D, plotter i brodadora digital) i <strong>espai brut</strong>
+              (talladora làser).
+            </p>
+          </div>
+          <div class="badges">
+            <span class="badge">Espai net</span>
+            <span class="badge">Espai brut</span>
+          </div>
+        </div>
+
+        <div class="maker-grid">
+          <!-- Impressores 3D -->
+          <article class="maker-card maker-card-featured">
+            <div class="maker-card-top">
+              <h3>🖨️ Impressores 3D (Espai net)</h3>
+              <span class="badge badge-hours">3 impressores</span>
+            </div>
+            <p>
+              Tenim <strong>3 impressores 3D</strong>: la <strong>Bambu Lab P2S Combo</strong>
+              (amb sistema multimaterial AMS) i <strong>dues de la marca SOVOL</strong>.
+            </p>
+
+            <div class="callout callout-danger">
+              <strong>⚠️ Avís important (SOVOL):</strong> les impressores <strong>SOVOL</strong>
+              <strong>no les facis servir</strong>, funcionen molt malament. Fes servir sempre la
+              Bambu Lab.
+            </div>
+
+            <div class="callout callout-info">
+              <strong>👤 Alumne referent:</strong> la Bambu Lab va perfecte. Si tens qualsevol
+              dubte per fer-la servir, busca l'<strong>Aran Bosque</strong> (alumne de 4t), és
+              referent maker i qui millor la domina.
+            </div>
+
+            <details open class="maker-details">
+              <summary>Guia ràpida d'ús · Bambu Lab P2S Combo</summary>
+              <div class="details-body">
+                <ol class="steps-list">
+                  <li>
+                    <strong>Aconsegueix o dissenya el model (.stl / .3mf):</strong> pots
+                    dissenyar a Tinkercad o descarregar models llestos des de
+                    <a href="https://makerworld.com/" target="_blank" rel="noopener noreferrer">MakerWorld</a>.
+                  </li>
+                  <li>
+                    <strong>Lamina amb Bambu Studio:</strong> obre el model a l'aplicació
+                    d'escriptori <strong>Bambu Studio</strong>, tria la impressora
+                    <em>Bambu Lab P2S</em>, el tipus de filament (PLA habitualment) i el color de
+                    l'AMS.
+                  </li>
+                  <li>
+                    <strong>Envia a imprimir i fes seguiment:</strong> envia el fitxer directament
+                    per Wi-Fi des de Bambu Studio o controla l'estat i la càmera des del mòbil amb
+                    l'app <strong>Bambu Handy</strong>.
+                  </li>
+                  <li>
+                    <strong>Comprova la primera capa:</strong> assegura't que la placa estigui
+                    neta i que la peça s'adhereix bé abans de deixar-la imprimint.
+                  </li>
+                </ol>
+
+                <div class="resource-links">
+                  <a
+                    class="resource-chip"
+                    href="https://bambulab.com/en/download"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    💻 Descarregar Bambu Studio i Bambu Handy ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://wiki.bambulab.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    📘 Wiki oficial Bambu Lab ↗
+                  </a>
+                  <a
+                    class="resource-chip"
+                    href="https://makerworld.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🧩 MakerWorld (Models 3D) ↗
+                  </a>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- Brodadora digital -->
+          <article class="maker-card">
+            <div class="maker-card-top">
+              <h3>🧵 Brodadora digital (Espai net)</h3>
+              <span class="badge badge-priority">Nivell avançat</span>
+            </div>
+            <p>
+              Molt poca gent la sap fer servir i és la <strong>màquina més complexa</strong> de
+              l'aula. Si t'animes a provar-la, aquí tens un vídeo per ajudar-te a començar:
+            </p>
+            <div class="resource-links">
+              <a
+                class="resource-chip"
+                href="https://www.youtube.com/watch?v=7w_neL0n9UM"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ▶️ Vídeo tutorial d'inici (YouTube) ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Plotter i talladora làser -->
+          <article class="maker-card">
+            <div class="maker-card-top">
+              <h3>✂️ Plotter (Espai net) i Talladora làser (Espai brut)</h3>
+              <span class="badge">Suport d'alumnat</span>
+            </div>
+            <p>
+              Per fer servir tant la <strong>plotter</strong> com la <strong>talladora làser</strong>,
+              et recomano que parlis amb el grup de <strong>referents makers de 4t</strong> o amb
+              alumnes de 3r com l'<strong>Oriol</strong> o la <strong>June</strong>. Ells et poden
+              ajudar i les saben fer servir molt bé.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          Guia de substitució · Institut Tramuntana · Contacte en cas de problema:
+          <a href="mailto:gerardcallereus@gmail.com">gerardcallereus@gmail.com</a> ·
+          <a href="../">Tornar a Tecnològicament</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
